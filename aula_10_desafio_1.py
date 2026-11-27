@@ -182,3 +182,5 @@ e. Link seu Github com o streamlit.io e visualize seu painel.
 # letra a
 
 st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(figBrInUSA, use_container_width=True)
+st.plotly_chart(fig3, use_container_width=True)
