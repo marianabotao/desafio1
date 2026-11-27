@@ -73,7 +73,7 @@ df['location'].unique() para visualizar o conteúdo mais facilmente).
 df['date'] = pd.to_datetime(df['date'])
 #df.info()
 
-d#f.isna().sum()
+#df.isna().sum()
 
 df = df.fillna(0)
 
