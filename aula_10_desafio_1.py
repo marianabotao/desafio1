@@ -46,7 +46,7 @@ st.set_page_config(page_title='Dash Vacinação', layout='wide')
 
 # letra d
 
-df = pd.read_csv('/content/vacinacao_corrigido.csv')
+df = pd.read_csv('vacinacao_corrigido.csv')
 
 # letra e
 
