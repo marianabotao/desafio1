@@ -148,20 +148,13 @@ figBrInUSA.show()
 filtro2 = df.query('location == "ASIA" or location == "CHINA"')
 #filtro2
 
-fig3 = px.histogram(
-    filtro2,
-    x='daily_vaccinations',
-    color='location',
-    barmode='overlay',  # Deixa as barras sobrepostas com transparência para facilitar a comparação
-    title='Distribuição de Vacinações Diárias - Ásia e China',
-    labels={
-        'daily_vaccinations': 'Vacinações Diárias',
-        'count': 'Quantidade de Dias',
-        'location': 'Localidade'
-    }
-)
+fig3 = px.histogram(filtro2,
+                    x='date',
+                    y='daily_vaccinations',
+                    color='location',
+                    barmode = 'overlay',
+                    title = 'Dados comparativos de pessoas vacinadas')
 
-fig3.update_yaxes(title_text='Quantidade de Dias')
 fig3.show()
 
 """4. Acerca do painel, faça:
