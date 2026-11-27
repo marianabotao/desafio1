@@ -31,7 +31,7 @@ e. Dê um nome para seu painel (Dica: use st.title() ).
 # letra a
 # instalamos a biblioteca do streamlit, porque o colab precisa usar também
 
-!pip install -q streamlit
+# !pip install -q streamlit
 
 # letra b
 
@@ -62,37 +62,37 @@ b. Verifique se o conteúdo da coluna location precisa de ajustes (dica: Use
 df['location'].unique() para visualizar o conteúdo mais facilmente).
 """
 
-df.info()
+#df.info()
 
 # a. Ao acessar o conjunto de dados, verifique se existe a necessidade de realizar
 # alguma limpeza nas colunas: date, total_vaccinations,
 # people_fully_vaccinated e daily_vaccinations.
 
-df[['date', 'total_vaccinations', 'people_fully_vaccinated', 'daily_vaccinations']]
+#df[['date', 'total_vaccinations', 'people_fully_vaccinated', 'daily_vaccinations']]
 
 df['date'] = pd.to_datetime(df['date'])
-df.info()
+#df.info()
 
-df.isna().sum()
+d#f.isna().sum()
 
 df = df.fillna(0)
 
-df.isna().sum()
+#df.isna().sum()
 
-df.head()
+#df.head()
 
-df[['date', 'total_vaccinations', 'people_fully_vaccinated', 'daily_vaccinations']]
+#df[['date', 'total_vaccinations', 'people_fully_vaccinated', 'daily_vaccinations']]
 
 # b. Verifique se o conteúdo da coluna location precisa de ajustes
 # (dica: Use df['location'].unique() para visualizar o conteúdo mais facilmente).
 
-df['location'].unique()
+#df['location'].unique()
 
 # No conjunto de dados, modifique na coluna ‘location’ o valor BRAZIL para
 # BRASIL (dica: use o str.replace() ).
 
 df['location'] = df['location'].str.replace('BRAZIL', 'BRASIL')
-df['location'].unique()
+#df['location'].unique()
 
 """3. Construindo gráficos:
 
@@ -125,7 +125,7 @@ fig1.show()
 
 filtro = df.query('location == "BRASIL" or location == "INDIA" or location == "UNITED STATES"')
 # filtro[filtro['location'] == "Brazil"]
-filtro
+#filtro
 
 figBrInUSA = px.pie (filtro,
                     names='location',              # Coluna com os nomes das fatias
@@ -146,7 +146,7 @@ figBrInUSA.show()
 # (dica: faça um filtro com ('location == "ASIA" or location == "CHINA"').
 
 filtro2 = df.query('location == "ASIA" or location == "CHINA"')
-filtro2
+#filtro2
 
 fig3 = px.histogram(
     filtro2,
